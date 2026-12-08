@@ -153,6 +153,7 @@ grub-mkconfig -o /boot/grub/grub.cfg
 ## Detach disk
 
 * Exit chroot
+* umount -R /mnt/arch
 * Shutdown vm
 * Remove the build disk without deleting the file 
 
