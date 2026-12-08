@@ -79,6 +79,8 @@ systemctl enable NetworkManager
 systemd-machine-id-setup
 
 sed -i 's/# %wheel ALL=(ALL:ALL) NOPASSWD: ALL/%wheel ALL=(ALL:ALL) NOPASSWD: ALL/' /etc/sudoers
+
+echo "kernel.printk = 3 3 3 3" > /etc/sysctl.d/20-quiet-printk.conf
 ```
 
 ## Add fstab entries
