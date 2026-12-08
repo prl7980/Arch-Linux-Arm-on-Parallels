@@ -48,11 +48,7 @@ install libarchive-tools for bsdstar
 ## Chroot to new disk
 
 ```bash
-mount --bind /mnt/arch /mnt/arch && cd /mnt/arch && rm /mnt/arch/etc/resolv.conf && cp /etc/resolv.conf etc && mount -t proc /proc proc && mount --make-rslave --rbind /sys sys && mount --make-rslave --rbind /dev dev && mount --make-rslave --rbind /run run
-
-chroot /mnt/arch /bin/bash
-
-try this arch-chroot /mnt/arch instead
+ arch-chroot /mnt/arch instead
 ```
 
 ```bash
