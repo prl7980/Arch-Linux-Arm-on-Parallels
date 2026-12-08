@@ -1,3 +1,13 @@
-pacman -S xorg plasma kde-applications plasma-x11-session sddm
+*** KDE Wayland ***
 
+pacman -S --needed plasma kde-applications
 
+systemctl enable plasmalogin
+
+Allow to work on users within KDE (https://bbs.archlinux.org/viewtopic.php?id=137998)
+
+sed -i 's/\trwh/\tfrwh/' /etc/login.defs
+
+reboot and log into KDE
+
+install parallels tools
