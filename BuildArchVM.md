@@ -110,6 +110,8 @@ sed -i 's/#PermitRootLogin prohibit-password/PermitRootLogin yes/' /etc/ssh/sshd
 ```
 Use this if you want the ability to ssh using root
 
+## Suppress console messages
+
 ```bash
 echo "kernel.printk = 3 3 3 3" > /etc/sysctl.d/20-quiet-printk.conf
 ```
