@@ -25,7 +25,7 @@ mkfs.ext4 /dev/sdb2
 ## Mount to the root filesystem
 
 ```bash
-mkdir /mnt/arch  
+mkdir -p /mnt/arch  
 mount /dev/sdb2 /mnt/arch  
 ```
 
