@@ -110,6 +110,10 @@ sed -i 's/#PermitRootLogin prohibit-password/PermitRootLogin yes/' /etc/ssh/sshd
 ```
 Use this if you want the ability to ssh using root
 
+```bash
+echo "kernel.printk = 3 3 3 3" > /etc/sysctl.d/20-quiet-printk.conf
+```
+
 ## Install Boot manager of choice
 There are two main methods to install a boot loader, systemd-boot or GRUB2, choose one of these listed below
 
