@@ -49,7 +49,7 @@ install libarchive-tools for bsdstar
 ## Chroot to new disk
 
 ```bash
- arch-chroot /mnt/arch
+arch-chroot /mnt/arch
 ```
 
 ```bash
