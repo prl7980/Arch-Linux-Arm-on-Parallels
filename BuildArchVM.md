@@ -38,9 +38,10 @@ mkswap /dev/sdb3
 ## Deploy files to new disk
 
 ```bash
-mkdir ~/arch  
-cd ~/arch  
-wget http://os.archlinuxarm.org/os/ArchLinuxARM-aarch64-latest.tar.gz  
+mkdir -p ~/arch
+cd ~/arch
+rm -f ArchLinuxARM-aarch64-latest.tar.gz
+wget http://os.archlinuxarm.org/os/ArchLinuxARM-aarch64-latest.tar.gz
 bsdtar -xpf ArchLinuxARM-aarch64-latest.tar.gz -C /mnt/arch
 ```
 install libarchive-tools for bsdstar
