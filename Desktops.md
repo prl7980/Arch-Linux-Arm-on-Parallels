@@ -1,8 +1,8 @@
 *** KDE Wayland ***
 
-pacman -S --needed plasma kde-applications
+sudo pacman -S --needed plasma kde-applications
 
-systemctl enable plasmalogin
+sudo systemctl enable plasmalogin
 
 Allow to work on users within KDE (https://bbs.archlinux.org/viewtopic.php?id=137998)
 
