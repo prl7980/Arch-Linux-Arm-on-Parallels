@@ -44,7 +44,7 @@ rm -f ArchLinuxARM-aarch64-latest.tar.gz
 wget http://os.archlinuxarm.org/os/ArchLinuxARM-aarch64-latest.tar.gz
 bsdtar -xpf ArchLinuxARM-aarch64-latest.tar.gz -C /mnt/arch
 ```
-install libarchive-tools for bsdtar if building on debian
+Note: install libarchive-tools for bsdtar if building on debian
 
 ## Chroot to new disk
 
